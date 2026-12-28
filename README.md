@@ -65,12 +65,17 @@ Hey, this is my stuff. I'm a software developer who can't leave a problem alone:
   <sub>NestJS, Go, PostgreSQL</sub>
 </td>
 <td width="50%" valign="top">
-  <h4>I also write about it</h4>
-  <a href="https://dev.to/karimkhaled/a-notification-service-is-not-an-sdk-ic1"><b>A notification service is not an SDK</b></a><br>
-  The design behind the notification service, the reasons and the trade-offs. Also on <a href="https://medium.com/@karimkhaled549/a-notification-service-is-not-an-sdk-c082ed4c5ba0">Medium</a>.
+  <a href="https://github.com/karim549549/3D-reservation"><img src="assets/rooftop.webp" width="100%" alt="A Nile rooftop going from morning to night"></a>
+  <h4><a href="https://github.com/karim549549/3D-reservation">3D Reservation</a></h4>
+  See the view from your seat before you book the table. An unofficial concept, built with <a href="https://github.com/HassanMuhammadd">Hassan</a>. <a href="https://3d-reservation.vercel.app">Take a seat</a>.<br>
+  <sub>Next.js, Three.js, Blender</sub>
 </td>
 </tr>
 </table>
+
+### I also write about it
+
+**[A notification service is not an SDK](https://dev.to/karimkhaled/a-notification-service-is-not-an-sdk-ic1)**: the design behind the notification service, the reasons and the trade-offs. Also on [Medium](https://medium.com/@karimkhaled549/a-notification-service-is-not-an-sdk-c082ed4c5ba0).
 
 <p align="center">
   <picture>
