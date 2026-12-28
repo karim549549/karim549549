@@ -1,0 +1,26 @@
+# Cards on the profile page: https://github.com/pedrocatalao/github-cool-readme
+user: karim549549
+
+show: [about, languages]
+
+count:
+  private: false
+  orgs: false
+
+look:
+  style: floating
+  color: cyan
+  background: 0a1014
+
+cards:
+  about:
+    title: About
+    headline: "Hi, I'm *Karim*"
+    lines:
+      - "Software engineer in Cairo"
+      - "I build backends with *NestJS*, web apps with *Next.js*, and AI tools"
+    facts:
+      now: Software Engineer at Digitas
+      stack: TypeScript, Python, PostgreSQL
+  languages:
+    hide: [HTML, CSS, SCSS, Jupyter Notebook]

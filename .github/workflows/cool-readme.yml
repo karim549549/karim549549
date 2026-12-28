@@ -1,0 +1,36 @@
+# Redraws the profile cards once a day. It uses only the token GitHub gives each run,
+# which cannot read private repositories. No personal token is stored.
+name: Update README cards
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: pedrocatalao/github-cool-readme@96c8f6e66790ff2456dd547aa7cc5cbf04d2065a # v1.12.0
+        with:
+          token: ${{ github.token }}
+          output: ${{ runner.temp }}/cards
+      - name: Publish the cards on the cards branch
+        run: |
+          git fetch --quiet --depth 1 origin cards:refs/remotes/origin/cards 2>/dev/null || true
+          git switch --quiet --orphan cards
+          cp "$RUNNER_TEMP"/cards/*.svg .
+          git add -- *.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m 'Update README cards'
+          if git rev-parse --quiet --verify origin/cards >/dev/null && git diff --quiet origin/cards HEAD; then
+            echo "No changes"
+            exit 0
+          fi
+          git push --force origin cards
