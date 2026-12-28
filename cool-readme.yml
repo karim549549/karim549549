@@ -17,10 +17,10 @@ cards:
     title: About
     headline: "Hi, I'm *Karim*"
     lines:
-      - "Software engineer in Cairo"
+      - "I see a problem, I open my editor"
       - "I build backends with *NestJS*, web apps with *Next.js*, and AI tools"
     facts:
-      now: Software Engineer at Digitas
+      based: Cairo, Egypt
       stack: TypeScript, Python, PostgreSQL
   languages:
     hide: [HTML, CSS, SCSS, Jupyter Notebook]

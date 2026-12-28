@@ -1,27 +1,75 @@
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="Karim Khaled. I see a problem. I open my editor.">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://2027-protfolio.vercel.app"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/karim-khaled-5711aa233"><b>LinkedIn</b></a> ·
+  <a href="https://dev.to/karimkhaled"><b>dev.to</b></a> ·
+  <a href="https://medium.com/@karimkhaled549"><b>Medium</b></a>
+</p>
+
+Hey, this is my stuff. I'm a software developer who can't leave a problem alone: I see it, I open my editor, and some time later there's a repo.
+
+### Things I built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/karim549549/museum-portfolio"><img src="assets/museum.webp" width="100%" alt="Walking through the 3D museum"></a>
+  <h4><a href="https://github.com/karim549549/museum-portfolio">The Museum</a></h4>
+  A portfolio you walk through as a 3D gallery. <a href="https://museum-sigma-five.vercel.app">Walk in</a>.<br>
+  <sub>Next.js, TypeScript, Three.js</sub>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/karim549549/devs-arena"><img src="assets/devs-arena.webp" width="100%" alt="The Devs Arena home page"></a>
+  <h4><a href="https://github.com/karim549549/devs-arena">Devs Arena</a></h4>
+  Strange briefs, small teams and a running clock. <a href="https://magazine-mauve.vercel.app">Enter</a>.<br>
+  <sub>Next.js, TypeScript, Prisma</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/karim549549/madda-labour-law-assistant"><img src="assets/madda.webp" width="100%" alt="Madda answering a labour law question with the article beside it"></a>
+  <h4><a href="https://github.com/karim549549/madda-labour-law-assistant">Madda</a></h4>
+  Ask about Egypt's labour law in Arabic or English and see the articles behind the answer. Correct on 16 of 20 held-out questions.<br>
+  <sub>Python, FastAPI, Next.js, pgvector, local models</sub>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/karim549549/wheel-portfolio"><img src="assets/wheel.webp" width="100%" alt="The portfolio turning on its wheel"></a>
+  <h4><a href="https://github.com/karim549549/wheel-portfolio">The Wheel</a></h4>
+  My portfolio, bent around a turning 3D wheel. <a href="https://2027-protfolio.vercel.app">Spin it</a>.<br>
+  <sub>Next.js, TypeScript, canvas</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/karim549549/notification-service"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+    <img src="assets/flow-light.svg" width="100%" alt="Messages flowing to email, SMS, WhatsApp and push">
+  </picture></a>
+  <h4><a href="https://github.com/karim549549/notification-service">Notification Service</a></h4>
+  Email, SMS, WhatsApp and push, with retries. One spec, written in two languages.<br>
+  <sub>NestJS, Go, PostgreSQL</sub>
+</td>
+<td width="50%" valign="top">
+  <h4>I also write about it</h4>
+  <a href="https://dev.to/karimkhaled/a-notification-service-is-not-an-sdk-ic1"><b>A notification service is not an SDK</b></a><br>
+  The design behind the notification service, the reasons and the trade-offs. Also on <a href="https://medium.com/@karimkhaled549/a-notification-service-is-not-an-sdk-c082ed4c5ba0">Medium</a>.
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karim549549/karim549549/cards/about-dark.svg">
-    <img src="https://raw.githubusercontent.com/karim549549/karim549549/cards/about-light.svg" width="400" alt="Karim Khaled, software engineer in Cairo">
+    <img src="https://raw.githubusercontent.com/karim549549/karim549549/cards/about-light.svg" width="400" alt="About Karim Khaled">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karim549549/karim549549/cards/languages-dark.svg">
     <img src="https://raw.githubusercontent.com/karim549549/karim549549/cards/languages-light.svg" width="400" alt="Most used languages">
   </picture>
 </p>
-
-<p align="center">
-  <a href="https://2027-protfolio.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/karim-khaled-5711aa233">LinkedIn</a> ·
-  <a href="https://dev.to/karimkhaled">Articles</a>
-</p>
-
-I'm a software engineer at Digitas (Publicis Groupe). I work on a live jobs platform with about 500K users, mostly in NestJS, Next.js and PostgreSQL. That code is private, so these are the projects I build on my own.
-
-### Projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[Egyptian Labour Law Assistant](https://github.com/karim549549/LAW-Agentic-Rag-)** | Answers labour law questions in Arabic and English, and shows the articles behind each answer. Correct on 16 of 20 held-out questions. | Python, FastAPI, Next.js, pgvector, local models |
-| **[Notification Service](https://github.com/karim549549/NOTIFICATION-MS)** | Sends messages by email, SMS, WhatsApp and push, with retries. One spec, written in two languages. [Read the article](https://dev.to/karimkhaled/a-notification-service-is-not-an-sdk-ic1). | NestJS, Go, PostgreSQL |
-| **[The Museum](https://github.com/karim549549/museum)** | A portfolio you walk through as a 3D gallery. [See it live](https://museum-sigma-five.vercel.app). | Next.js, TypeScript, Three.js |
-| **[Devs Arena](https://github.com/karim549549/GlassDoor)** | Timed coding challenges. [See it live](https://magazine-mauve.vercel.app). | Next.js, TypeScript, Prisma |
