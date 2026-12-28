@@ -14,6 +14,15 @@
 
 Hey, this is my stuff. I'm a software developer who can't leave a problem alone: I see it, I open my editor, and some time later there's a repo.
 
+### What I build with
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <img src="assets/stack-light.svg" width="100%" alt="TypeScript, NestJS, Node.js, Python, FastAPI, Go, GraphQL, PostgreSQL, Redis, RabbitMQ, Next.js, React, Three.js, Tailwind, Prisma, TypeORM, Supabase, MongoDB, Docker, Ollama">
+  </picture>
+</p>
+
 ### Things I built
 
 <table>
